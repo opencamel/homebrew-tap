@@ -1,8 +1,8 @@
 cask "2100laike" do
   arch arm: "aarch64"
 
-  version "1.0.4"
-  sha256 arm: "7c758a8a3a856a53f5f0f82f219e1c668920d484aa07a5901a0c9c42c61f0020"
+  version "1.0.5"
+  sha256 arm: "8279b3290f4943bf3e2cf54b0f1ac10b98611e49595d30aab57cfb7365e9b5ef"
 
   url "https://release.2100laike.com/desktop/releases/v#{version}/2100laike_#{version}_#{arch}.dmg"
   name "2100laike"
