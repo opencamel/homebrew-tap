@@ -8,6 +8,6 @@ Homebrew tap for [opencamel](https://github.com/opencamel) projects.
 brew install --cask opencamel/tap/2100laike
 ```
 
-Current version: **1.1.1** · [releases](https://github.com/opencamel/laike-releases/releases) · [homepage](https://www.2100laike.com/)
+Current version: **1.2.0** · [releases](https://github.com/opencamel/laike-releases/releases) · [homepage](https://www.2100laike.com/)
 
 The cask is rewritten by the release pipeline (`release:homebrew-tap`); do not edit it by hand.
